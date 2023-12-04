@@ -41,6 +41,6 @@ In both cases you get the metadata printed. You can extract the information, you
 
 ## exiftool
 
-With exiftool, the command line is the both for all supported image formats:
+With exiftool, the command line is the same for all supported image formats:
 
     exiftool -p '$comment' FILENAME.png
